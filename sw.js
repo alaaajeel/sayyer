@@ -5,13 +5,15 @@
  * - Routing and search always go to the network: stale routes or results would be wrong.
  */
 // Bump on each release so old caches are dropped when the new worker activates.
-const VERSION = 'sayyer-v21-1.12.0';
+const VERSION = 'sayyer-v23-1.12.1';
 const SHELL = `${VERSION}-shell`;
 const TILES = `${VERSION}-tiles`;
 const MAX_TILES = 600;
 
 /** Fonts, icons and base style for the downloaded offline map (bundled with the app, ~4.6 MB). */
 const OFFLINE_ASSETS = [
+  './offline/road-details.geojson.gz', './offline/preview/route.json',
+  ...[10218,10219,10220].flatMap(x => [6587,6588,6589].map(y => `./offline/preview/${x}-${y}.pbf`)),
   ...['congestion','accident','road_closure','police_checkpoint','speed_radar','roadwork','pothole','road_hazard','speed_bump','speed_camera','red_light_camera','traffic_signal','dangerous_junction'].map(name => `./icons/sayyer-pack/reports/${name}.svg`),
   "./icons/pucks/arrow.png",
   "./icons/pucks/private-car.png",
