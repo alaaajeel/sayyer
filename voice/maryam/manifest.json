@@ -1387,6 +1387,21 @@
    "file": "agent/offline_search.mp3",
    "spoken": "ماكو نت، أدور بالخرائط المحفوظة.",
    "source": "generate"
+  },
+  "resp.greeting_where": {
+   "file": "voice/greeting_where.mp3",
+   "spoken": "يا هلا، وين رايح اليوم؟",
+   "source": "recorded_by_owner"
+  },
+  "resp.tadallal": {
+   "file": "voice/tadallal.mp3",
+   "spoken": "تدلل من عيوني.",
+   "source": "recorded_by_owner"
+  },
+  "resp.tumur_amr": {
+   "file": "voice/tumur_amr.mp3",
+   "spoken": "تأمر أمر.",
+   "source": "recorded_by_owner"
   }
  }
 }

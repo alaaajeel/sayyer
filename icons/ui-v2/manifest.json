@@ -1,0 +1,233 @@
+{
+  "version": "1.0.0",
+  "poi": [
+    {
+      "id": "fuel",
+      "label_ar": "وقود",
+      "color": "#d49a4b",
+      "svg": "icons/poi/fuel.svg",
+      "png_2x": "png/poi/fuel@64.png"
+    },
+    {
+      "id": "camera",
+      "label_ar": "كاميرا",
+      "color": "#8872b5",
+      "svg": "icons/poi/camera.svg",
+      "png_2x": "png/poi/camera@64.png"
+    },
+    {
+      "id": "cross",
+      "label_ar": "مستشفى",
+      "color": "#cf666d",
+      "svg": "icons/poi/cross.svg",
+      "png_2x": "png/poi/cross@64.png"
+    },
+    {
+      "id": "shopping-bag",
+      "label_ar": "متجر",
+      "color": "#a278be",
+      "svg": "icons/poi/shopping-bag.svg",
+      "png_2x": "png/poi/shopping-bag@64.png"
+    },
+    {
+      "id": "utensils",
+      "label_ar": "مطعم",
+      "color": "#bf8058",
+      "svg": "icons/poi/utensils.svg",
+      "png_2x": "png/poi/utensils@64.png"
+    },
+    {
+      "id": "landmark",
+      "label_ar": "معلم",
+      "color": "#5b9e87",
+      "svg": "icons/poi/landmark.svg",
+      "png_2x": "png/poi/landmark@64.png"
+    },
+    {
+      "id": "wrench",
+      "label_ar": "صيانة",
+      "color": "#6b9ead",
+      "svg": "icons/poi/wrench.svg",
+      "png_2x": "png/poi/wrench@64.png"
+    },
+    {
+      "id": "parking",
+      "label_ar": "موقف",
+      "color": "#538ac6",
+      "svg": "icons/poi/parking.svg",
+      "png_2x": "png/poi/parking@64.png"
+    },
+    {
+      "id": "coffee",
+      "label_ar": "مقهى",
+      "color": "#aa845f",
+      "svg": "icons/poi/coffee.svg",
+      "png_2x": "png/poi/coffee@64.png"
+    },
+    {
+      "id": "school",
+      "label_ar": "مدرسة",
+      "color": "#6e91ab",
+      "svg": "icons/poi/school.svg",
+      "png_2x": "png/poi/school@64.png"
+    },
+    {
+      "id": "zap",
+      "label_ar": "شحن",
+      "color": "#438f78",
+      "svg": "icons/poi/zap.svg",
+      "png_2x": "png/poi/zap@64.png"
+    },
+    {
+      "id": "pill",
+      "label_ar": "صيدلية",
+      "color": "#609d87",
+      "svg": "icons/poi/pill.svg",
+      "png_2x": "png/poi/pill@64.png"
+    }
+  ],
+  "reports": [
+    {
+      "id": "accident",
+      "label_ar": "حادث",
+      "color": "#cf666d",
+      "svg": "icons/reports/accident.svg",
+      "png_2x": "png/reports/accident@64.png"
+    },
+    {
+      "id": "traffic",
+      "label_ar": "زحمة",
+      "color": "#d49a4b",
+      "svg": "icons/reports/traffic.svg",
+      "png_2x": "png/reports/traffic@64.png"
+    },
+    {
+      "id": "road-closed",
+      "label_ar": "طريق مقطوع",
+      "color": "#ba5464",
+      "svg": "icons/reports/road-closed.svg",
+      "png_2x": "png/reports/road-closed@64.png"
+    },
+    {
+      "id": "pothole",
+      "label_ar": "حفرة",
+      "color": "#8e938c",
+      "svg": "icons/reports/pothole.svg",
+      "png_2x": "png/reports/pothole@64.png"
+    },
+    {
+      "id": "road-hazard",
+      "label_ar": "خطر بالطريق",
+      "color": "#bf8058",
+      "svg": "icons/reports/road-hazard.svg",
+      "png_2x": "png/reports/road-hazard@64.png"
+    },
+    {
+      "id": "speed-bump",
+      "label_ar": "مطب / طبة",
+      "color": "#c3a454",
+      "svg": "icons/reports/speed-bump.svg",
+      "png_2x": "png/reports/speed-bump@64.png"
+    },
+    {
+      "id": "checkpoint",
+      "label_ar": "سيطرة",
+      "color": "#538ac6",
+      "svg": "icons/reports/checkpoint.svg",
+      "png_2x": "png/reports/checkpoint@64.png"
+    },
+    {
+      "id": "speed-camera",
+      "label_ar": "كاميرا سرعة",
+      "color": "#8872b5",
+      "svg": "icons/reports/speed-camera.svg",
+      "png_2x": "png/reports/speed-camera@64.png"
+    },
+    {
+      "id": "mobile-radar",
+      "label_ar": "رادار متحرك",
+      "color": "#a278be",
+      "svg": "icons/reports/mobile-radar.svg",
+      "png_2x": "png/reports/mobile-radar@64.png"
+    },
+    {
+      "id": "red-light-camera",
+      "label_ar": "كاميرا قطع إشارة",
+      "color": "#b76584",
+      "svg": "icons/reports/red-light-camera.svg",
+      "png_2x": "png/reports/red-light-camera@64.png"
+    },
+    {
+      "id": "traffic-light",
+      "label_ar": "إشارة مرورية",
+      "color": "#438f78",
+      "svg": "icons/reports/traffic-light.svg",
+      "png_2x": "png/reports/traffic-light@64.png"
+    },
+    {
+      "id": "dangerous-junction",
+      "label_ar": "تقاطع خطر",
+      "color": "#cf666d",
+      "svg": "icons/reports/dangerous-junction.svg",
+      "png_2x": "png/reports/dangerous-junction@64.png"
+    },
+    {
+      "id": "roadworks",
+      "label_ar": "صيانة",
+      "color": "#b99555",
+      "svg": "icons/reports/roadworks.svg",
+      "png_2x": "png/reports/roadworks@64.png"
+    }
+  ],
+  "controls": [
+    {
+      "id": "menu",
+      "svg": "icons/controls/menu.svg"
+    },
+    {
+      "id": "layers",
+      "svg": "icons/controls/layers.svg"
+    },
+    {
+      "id": "locate",
+      "svg": "icons/controls/locate.svg"
+    },
+    {
+      "id": "mic",
+      "svg": "icons/controls/mic.svg"
+    },
+    {
+      "id": "search",
+      "svg": "icons/controls/search.svg"
+    },
+    {
+      "id": "home",
+      "svg": "icons/controls/home.svg"
+    },
+    {
+      "id": "work",
+      "svg": "icons/controls/work.svg"
+    },
+    {
+      "id": "star",
+      "svg": "icons/controls/star.svg"
+    },
+    {
+      "id": "clock",
+      "svg": "icons/controls/clock.svg"
+    },
+    {
+      "id": "close",
+      "svg": "icons/controls/close.svg"
+    },
+    {
+      "id": "arrow",
+      "svg": "icons/controls/arrow.svg"
+    },
+    {
+      "id": "route",
+      "svg": "icons/controls/route.svg"
+    }
+  ],
+  "notes": "Asset identifiers are kit IDs, not confirmed production report enum values."
+}
